@@ -1,0 +1,14 @@
+{
+  "name": "russysbbq-bot",
+  "version": "1.0.0",
+  "description": "Russy's BBQ WhatsApp Order Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "axios": "^1.6.0"
+  }
+}
